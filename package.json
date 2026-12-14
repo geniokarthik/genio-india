@@ -11,7 +11,7 @@
   "dependencies": {
     "crypto-js": "^4.2.0",
     "framer-motion": "^12.4.7",
-    "minimatch": "^10.2.4",
+    "minimatch": "^11.0.13",
     "next": "^16.4.5",
     "nodemailer": "^10.1.4",
     "react": "^19.0.0",
